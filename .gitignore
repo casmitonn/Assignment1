@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+*.log
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IKKE push video/rapport
+*.mp4
+*.MOV
+*.odt
+*.tmp
